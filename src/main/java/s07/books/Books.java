@@ -1,6 +1,7 @@
 package s07.books;
 
 import java.util.List;
+import java.util.Comparator;
 
 /** Section 7: the data from the streams question. */
 public class Books {
@@ -15,4 +16,11 @@ public class Books {
         );
         return library;
     }
+
+    List<String> booksOver500 = library().stream()
+        .filter(s -> s.pages > 500)
+        .sorted(Comparator.comparing(s -> s.title))
+        .map(s -> s.title)
+        .toList();
+
 }
