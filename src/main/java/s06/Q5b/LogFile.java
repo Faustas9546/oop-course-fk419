@@ -4,6 +4,8 @@ import java.io.*;
 import java.nio.file.*;
 
 public class LogFile implements AutoCloseable {
+
+    // James: Yes - this works...can explain why in supervision
     private final Writer writer;
 
     public LogFile(Path path) throws IOException {

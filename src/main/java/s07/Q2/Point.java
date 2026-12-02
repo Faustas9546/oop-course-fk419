@@ -11,6 +11,8 @@ public final class Point implements Comparable<Point>{
 
     @Override 
     public int compareTo(Point a) {
+
+        // James: Good
         int c1 =  Integer.compare(z, a.z);
         if(c1 != 0) {
             return c1;

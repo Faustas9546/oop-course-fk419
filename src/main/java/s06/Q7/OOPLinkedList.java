@@ -13,6 +13,7 @@ public class OOPLinkedList {
     public OOPLinkedList(OOPLinkedList original) {
         this.head = null;
 
+        // James: Good; although there are slightly more performant ways of doing this
         OOPLinkedListElement temp = original.head;
         ArrayList<Integer> values = new ArrayList<>();
 

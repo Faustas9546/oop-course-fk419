@@ -14,6 +14,8 @@ public class MyClass implements Cloneable{
         }
     }
 
+    // James: This works, but is not really what the question was asking for.
+    // Will discuss in supervision
     @Override 
     public Object clone() {
         return new MyClass(this);

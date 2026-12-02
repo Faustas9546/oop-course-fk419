@@ -5,6 +5,8 @@ import java.util.List;
 
 public class Main {
 
+    // James: Good...except for use of static class....why?
+
     static class Student {
         int numberOfTicks;
 
